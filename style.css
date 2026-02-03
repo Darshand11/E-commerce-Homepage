@@ -1,0 +1,301 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+/* ======================= GENERAL BODY ======================= */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #f2f2f2, #d9e4f5);
+  background-size: 400% 400%;
+  animation: gradientShift 15s ease infinite;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ======================= NAVBAR ======================= */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: #111;
+  color: white;
+}
+
+.navbar input {
+  width: 40%;
+  padding: 8px;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+}
+
+.nav-icons span, .nav-icons a {
+  margin-left: 15px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.login-link:hover {
+  color: #ff6b6b;
+}
+
+/* ======================= HERO SECTION ======================= */
+.hero {
+  height: 75vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+              url("https://images.unsplash.com/photo-1580910051077-0d36df99b6c6?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+  overflow: hidden;
+}
+
+/* Hero Card with Glass Effect */
+.hero-content {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 40px 60px;
+  border-radius: 15px;
+  color: white;
+  max-width: 500px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+  animation: floatHero 4s ease-in-out infinite;
+}
+
+/* Floating Animation for Hero */
+@keyframes floatHero {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+  100% { transform: translateY(0); }
+}
+
+/* Hero Button */
+.hero-content button {
+  padding: 12px 25px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.hero-content button:hover {
+  background: #222;
+  transform: scale(1.05);
+}
+
+/* Floating Shapes in Hero */
+.hero-shape {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.3;
+  animation: floatShape 6s ease-in-out infinite;
+}
+
+.shape1 {
+  width: 120px;
+  height: 120px;
+  background: #ff6b6b;
+  top: 20%;
+  left: 10%;
+}
+
+.shape2 {
+  width: 200px;
+  height: 200px;
+  background: #1dd1a1;
+  bottom: 15%;
+  right: 15%;
+}
+
+.shape3 {
+  width: 100px;
+  height: 100px;
+  background: #5f27cd;
+  top: 50%;
+  right: 5%;
+}
+
+@keyframes floatShape {
+  0% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-10px) rotate(180deg); }
+  100% { transform: translateY(0) rotate(360deg); }
+}
+
+/* ======================= CATEGORIES ======================= */
+.categories {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 30px;
+}
+
+.cat {
+  background: #ddd;
+  padding: 30px;
+  text-align: center;
+  font-weight: bold;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.cat:hover {
+  background: #bbb;
+  transform: scale(1.05);
+}
+
+/* ======================= PRODUCTS ======================= */
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 30px;
+}
+
+.product {
+  border: 1px solid #ccc;
+  padding: 15px;
+  text-align: center;
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+  border-radius: 10px;
+  background: white;
+}
+
+.product:hover {
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  transform: translateY(-5px);
+}
+
+.product img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.product button {
+  margin-top: 10px;
+  padding: 8px;
+  width: 100%;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: transform 0.2s ease;
+}
+
+.product button:hover {
+  transform: scale(1.05);
+}
+
+/* ======================= LOGIN PAGE ======================= */
+.login-body {
+  height: 100vh;
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 0.6)
+    ),
+    url("https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-container {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 35px;
+  width: 340px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0); }
+}
+
+.login-container h2 {
+  color: white;
+  margin-bottom: 20px;
+}
+
+.login-container input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+}
+
+.login-container button {
+  width: 100%;
+  padding: 12px;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.login-container button:hover {
+  background: #222;
+}
+
+.back-home {
+  display: inline-block;
+  margin-top: 18px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* ======================= FOOTER ======================= */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #111;
+  color: white;
+}
+
+/* ======================= RESPONSIVE ======================= */
+@media (max-width: 768px) {
+  .categories {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .navbar input {
+    width: 50%;
+  }
+
+  .hero-content {
+    padding: 30px 20px;
+  }
+  
+  .login-container {
+    width: 90%;
+    padding: 25px;
+  }
+}

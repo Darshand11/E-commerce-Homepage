@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>E-commerce Homepage</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <h1 class="logo">ShopNow</h1>
+
+    <input type="text" placeholder="Search products..." />
+
+    <div class="nav-icons">
+      <span>🛒 <span id="cart-count">0</span></span>
+      <a href="login.html" class="login-link">Login</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>🔥 Big Sale 50% Off 🔥</h2>
+      <p>Premium products at unbeatable prices</p>
+      <button>Shop Now</button>
+    </div>
+
+    <!-- Optional floating shapes -->
+    <div class="hero-shape shape1"></div>
+    <div class="hero-shape shape2"></div>
+    <div class="hero-shape shape3"></div>
+  </section>
+
+  <!-- Categories -->
+  <section class="categories">
+    <div class="cat">Men</div>
+    <div class="cat">Women</div>
+    <div class="cat">Electronics</div>
+    <div class="cat">Shoes</div>
+  </section>
+
+  <!-- Products -->
+  <section class="products">
+
+    <!-- Product 1 -->
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1520975916090-3105956dac38?auto=format&fit=crop&w=400&q=80" alt="T-Shirt">
+      <h3>Men T-Shirt</h3>
+      <p>₹499</p>
+      <button onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=400&q=80" alt="Headphones">
+      <h3>Headphones</h3>
+      <p>₹1999</p>
+      <button onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=400&q=80" alt="Shoes">
+      <h3>Running Shoes</h3>
+      <p>₹2999</p>
+      <button onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=400&q=80" alt="Mobile Phone">
+      <h3>Smartphone</h3>
+      <p>₹14999</p>
+      <button onclick="addToCart()">Add to Cart</button>
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 ShopNow. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
